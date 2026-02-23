@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Sound Hunt
+Name[sv]=uljudjakten
+Comment=Audio-based learning game with sound recognition
+Exec=ljudjakten
+Icon=org.example.ljudjakten
+Terminal=false
+Type=Application
+Categories=Education;Game;
+StartupNotify=true

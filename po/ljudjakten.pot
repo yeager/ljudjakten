@@ -1,0 +1,130 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-02-23 09:24+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/main.py:16
+msgid "Animal Sounds"
+msgstr ""
+
+#: src/main.py:30
+msgid "Vehicle Sounds"
+msgstr ""
+
+#: src/main.py:44
+msgid "House Sounds"
+msgstr ""
+
+#: src/main.py:58
+msgid "Music Sounds"
+msgstr ""
+
+#: src/main.py:144
+msgid "Next Question"
+msgstr ""
+
+#: src/main.py:161
+msgid "Question"
+msgstr ""
+
+#: src/main.py:164
+msgid "Listen to the sound and find what makes it!"
+msgstr ""
+
+#: src/main.py:165
+msgid "Play Sound"
+msgstr ""
+
+#: src/main.py:250
+msgid "Correct!"
+msgstr ""
+
+#: src/main.py:250 src/main.py:264
+msgid "makes"
+msgstr ""
+
+#: src/main.py:267
+msgid "Hear Again"
+msgstr ""
+
+#: src/main.py:285
+msgid "Amazing! You have great ears!"
+msgstr ""
+
+#: src/main.py:287
+msgid "Excellent listening skills!"
+msgstr ""
+
+#: src/main.py:289
+msgid "Good job! Keep listening!"
+msgstr ""
+
+#: src/main.py:291
+msgid "Practice makes perfect!"
+msgstr ""
+
+#: src/main.py:298
+msgid "Correct"
+msgstr ""
+
+#: src/main.py:306
+msgid "🎉 Celebration Sounds!"
+msgstr ""
+
+#: src/main.py:319
+msgid "Sound Hunt"
+msgstr ""
+
+#: src/main.py:342
+msgid "Sound Hunt!"
+msgstr ""
+
+#: src/main.py:347
+msgid "Listen to sounds and find what makes them!"
+msgstr ""
+
+#: src/main.py:394 src/main.py:450
+msgid "Back"
+msgstr ""
+
+#: src/main.py:399
+msgid "Choose Level"
+msgstr ""
+
+#: src/main.py:408
+msgid "Easy"
+msgstr ""
+
+#: src/main.py:408
+msgid "3 pictures + words"
+msgstr ""
+
+#: src/main.py:409
+msgid "Medium"
+msgstr ""
+
+#: src/main.py:409
+msgid "6 pictures only"
+msgstr ""
+
+#: src/main.py:410
+msgid "Hard"
+msgstr ""
+
+#: src/main.py:410
+msgid "9 pictures only"
+msgstr ""
