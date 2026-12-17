@@ -3,6 +3,8 @@
 from setuptools import setup, find_packages
 
 setup(
+    data_files=[("share/icons/hicolor/scalable/apps", ['data/icons/org.example.ljudjakten.svg']),
+                ("share/applications", ['data/org.example.ljudjakten.desktop'])],
     name="ljudjakten",
     version="1.0.0",
     description="Sound Hunt - Visual school schedule builder for children",
