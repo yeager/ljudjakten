@@ -6,7 +6,7 @@ setup(
     data_files=[("share/icons/hicolor/scalable/apps", ['data/icons/org.example.ljudjakten.svg']),
                 ("share/applications", ['data/org.example.ljudjakten.desktop'])],
     name="ljudjakten",
-    version="1.0.0",
+    version="1.0.1",
     description="Sound Hunt - Visual school schedule builder for children",
     long_description=open("README.md").read(),
     long_description_content_type="text/markdown",
